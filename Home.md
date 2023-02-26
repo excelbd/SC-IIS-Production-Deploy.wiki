@@ -6,36 +6,36 @@ This repo we will describes how to configure an Internet Information Services (I
 
 Make sure to follow every step one by one otherwise you will got an error. So Be carefully apply all of the instruction which is provided on this documentation then you will be able to successfully deploy Dot NET Application to IIS Server. 
 
-* [Add A record](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Add-A-record)
+* [Add A record](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Add-A-record)
 
-* [Download All Kind of Required Tools](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Download-Tools)
+* [Download All Kind of Required Tools](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Download-Tools)
 
-* [Install IIS Manager and All of Required IIS Components](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Install-IIS-and-All-of-Required-IIS-Components)
+* [Install IIS Manager and All of Required IIS Components](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Install-IIS-and-All-of-Required-IIS-Components)
 
-* [Configure Host Name](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Configure-Host-Name)
+* [Configure Host Name](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Configure-Host-Name)
 
-* [Configure Database Connection](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Configure-Database)
+* [Configure Database Connection](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Configure-Database)
 
-* [Publish Your Application From Visual Studio](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Publish-Your-Application)
+* [Publish Your Application From Visual Studio](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Publish-Your-Application)
 
 * [Deploy Application on IIS Server](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Deploy-Application-on-Your-Server)
 
 * [Install SSL Certificate on IIS Server](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Install-SSL-Certificate-on-IIS-Server)
 
-* [Browse Your Application](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Browse-Your-Application)
+* [Browse Your Application](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Browse-Your-Application)
 
 
 # Troubleshooting
 
-* [Development Mode Error](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Development-Mode)
-* [Site Not Found Error](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Site-Not-Found)
-* [Web Config Error/Edit Issue](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Configure-Error)
+* [Development Mode Error](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Development-Mode)
+* [Site Not Found Error](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Site-Not-Found)
+* [Web Config Error/Edit Issue](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Configure-Error)
 
 # Site Name Update
 
 * Update Your Existing Domain, Follow the instruction from [here](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Configure-Host-Name)
-* Install SSL Certificate for New Domain, Follow the instruction from [here](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Install-SSL-Certificate-on-IIS-Server)
-* Remove HTTP Binding & Run the Application, Follow the instruction from [here](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Browse-Your-Application#remove-http-binding)
+* Install SSL Certificate for New Domain, Follow the instruction from [here](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Install-SSL-Certificate-on-IIS-Server)
+* Remove HTTP Binding & Run the Application, Follow the instruction from [here](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Browse-Your-Application#remove-http-binding)
 
 
 
