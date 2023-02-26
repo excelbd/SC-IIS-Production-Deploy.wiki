@@ -18,7 +18,7 @@ Make sure to follow every step one by one otherwise you will got an error. So Be
 
 * [Publish Your Application From Visual Studio](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Publish-Your-Application)
 
-* [Deploy Application on IIS Server](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Deploy-Application-on-Your-Server)
+* [Deploy Application on IIS Server](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Deploy-Application-on-Your-Server)
 
 * [Install SSL Certificate on IIS Server](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Install-SSL-Certificate-on-IIS-Server)
 
