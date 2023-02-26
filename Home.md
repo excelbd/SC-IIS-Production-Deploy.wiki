@@ -20,7 +20,7 @@ Make sure to follow every step one by one otherwise you will got an error. So Be
 
 * [Deploy Application on IIS Server](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Deploy-Application-on-Your-Server)
 
-* [Install SSL Certificate on IIS Server](https://github.com/excel-azmin/IIS-Production-Deployment/wiki/Install-SSL-Certificate-on-IIS-Server)
+* [Install SSL Certificate on IIS Server](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Install-SSL-Certificate-on-IIS-Server)
 
 * [Browse Your Application](https://github.com/excelbd/SC-IIS-Production-Deploy/wiki/Browse-Your-Application)
 
